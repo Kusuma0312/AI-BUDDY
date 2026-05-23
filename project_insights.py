@@ -23,7 +23,7 @@ import google.generativeai as genai
 
 
 def _ensure_genai():
-    genai.configure(api_key="AIzaSyDms74bRq8kZqEHndHfviJBeVewCP0NzO8")
+    genai.configure(api_key="")
     model = genai.GenerativeModel("gemini-3.1-flash-lite")
 
 def _get_gemini_model(model_name: str):
